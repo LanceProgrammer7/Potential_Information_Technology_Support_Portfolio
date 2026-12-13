@@ -33,7 +33,7 @@ Topics include:
 - Windows update issues
 - File and permission errors
 
-[View troubleshooting guide](documentation/troubleshooting-guide.md)
+[View troubleshooting guide](troubleshooting-guide.md)
 ### 2. PowerShell Support Scripts
 Created scripts to automate common IT-support tasks.
 
@@ -46,7 +46,7 @@ Examples include:
 - Creating user-friendly diagnostic reports
 - Cleaning temporary files
 
-[View scripts](scripts/)
+[View scripts](support-scripts.ps1)
 ### 3. Home Lab Documentation
 Documented a small practice environment for learning system administration
 and networking concepts.
@@ -60,7 +60,7 @@ The lab includes:
 - Permissions testing
 - Backup and recovery exercises
 
-[View home lab documentation](projects/home-lab/)
+[View home lab documentation]([projects/home-lab/](https://github.com/users/LanceProgrammer7/projects/5/views/1))
 ### 4. Network Troubleshooting Lab
 Investigated common connectivity problems using a structured troubleshooting
 process.
@@ -73,7 +73,7 @@ Tasks included:
 - Checking ports and services
 - Documenting the resolution steps
 
-[View network lab](projects/network-troubleshooting/)
+[View network lab][(projects/network-troubleshooting/)](https://github.com/users/LanceProgrammer7/projects/6)
 ### 5. Technical Documentation Project
 Created step-by-step documentation for a common IT procedure.
 
@@ -86,7 +86,7 @@ Each document includes:
 - Troubleshooting notes
 - Escalation guidance
 
-[View documentation](documentation/)
+[View documentation][(documentation/)](https://github.com/LanceProgrammer7/Potential_Information_Technology_Support_Portfolio/blob/main/create-diagnostic-report.md)
 ## Support Methodology
 I use a structured support process:
 1. Define and record the issue.
