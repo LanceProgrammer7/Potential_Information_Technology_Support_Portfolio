@@ -73,7 +73,7 @@ Tasks included:
 - Checking ports and services
 - Documenting the resolution steps
 
-[View network lab][(projects/network-troubleshooting/)](https://github.com/users/LanceProgrammer7/projects/6)
+[View network lab](/network-troubleshooting-lab.md)
 ### 5. Technical Documentation Project
 Created step-by-step documentation for a common IT procedure.
 
