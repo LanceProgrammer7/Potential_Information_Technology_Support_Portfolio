@@ -60,7 +60,7 @@ The lab includes:
 - Permissions testing
 - Backup and recovery exercises
 
-[View home lab documentation]([projects/home-lab/](https://github.com/users/LanceProgrammer7/projects/5/views/1))
+[View home lab documentation](https://github.com/LanceProgrammer7/Potential_Information_Technology_Support_Portfolio/blob/main/home-lab.md)
 ### 4. Network Troubleshooting Lab
 Investigated common connectivity problems using a structured troubleshooting
 process.
