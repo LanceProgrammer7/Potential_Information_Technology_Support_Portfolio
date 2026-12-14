@@ -86,7 +86,7 @@ Each document includes:
 - Troubleshooting notes
 - Escalation guidance
 
-[View documentation][(documentation/)](https://github.com/LanceProgrammer7/Potential_Information_Technology_Support_Portfolio/blob/main/create-diagnostic-report.md)
+[View documentation](https://github.com/LanceProgrammer7/Potential_Information_Technology_Support_Portfolio/blob/main/create-diagnostic-report.md)
 ## Support Methodology
 I use a structured support process:
 1. Define and record the issue.
